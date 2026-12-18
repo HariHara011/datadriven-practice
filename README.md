@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/fiery_pine_3838), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Active Users With April Transactions](./practice/sql/active-users-with-april-transactions) | SQL | Medium | 2026-12-18 |
 | [Active Token Owners in 2026](./practice/sql/active-token-owners-in-year) | SQL | Easy | 2026-12-18 |
 
 <!-- datadriven:index:end -->
